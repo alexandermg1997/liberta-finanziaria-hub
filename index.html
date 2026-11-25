@@ -24,6 +24,14 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Libertà Finanziaria — educazione finanziaria in italiano">
+<link rel="canonical" href="https://alexandermg1997.github.io/liberta-finanziaria-hub/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"La guida è davvero gratuita?","acceptedAnswer":{"@type":"Answer","text":"Sì. La guida in 7 punti e la checklist di 30 giorni sono gratuite, senza corsi a pagamento né promesse di rendimento."}},
+ {"@type":"Question","name":"Questo sito fa consulenza finanziaria?","acceptedAnswer":{"@type":"Answer","text":"No. Il contenuto è educativo e generale: non sostituisce la consulenza di un professionista abilitato."}},
+ {"@type":"Question","name":"Come funziona la community?","acceptedAnswer":{"@type":"Answer","text":"Ogni giorno pubblichiamo uno Short in italiano e un riassunto nella community Telegram; chi vuole riceve anche la guida via email."}}
+]}
+</script>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Libertà Finanziaria">
 <meta name="twitter:description" content="Smontiamo una bugia sul denaro ogni giorno. Guida gratuita in 3 punti.">
@@ -137,7 +145,8 @@
     color:var(--green);border:1px solid rgba(63,178,127,.35);padding:5px 10px;border-radius:999px;
   }
 
-  .social{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .social{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  @media(max-width:1000px){.social{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:860px){.social{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:420px){.social{grid-template-columns:1fr}}
   .scard{
@@ -189,6 +198,35 @@
   footer a:hover{color:var(--cream)}
   .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 
+  /* Community + lead capture */
+  .community{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}
+  @media(max-width:860px){.community{grid-template-columns:1fr}}
+  .leadbox,.tgbox{
+    background:linear-gradient(160deg,var(--panel),var(--bg-2));border:1px solid var(--line);
+    border-radius:var(--radius);padding:28px 24px;
+  }
+  .leadbox h3,.tgbox h3{font-size:1.5rem;margin:10px 0 8px}
+  .leadbox p,.tgbox p{color:var(--muted);font-size:.93rem;margin:0 0 16px}
+  .lead-form{display:flex;flex-direction:column;gap:10px}
+  .lead-form input[type=email]{
+    width:100%;padding:13px 15px;border-radius:11px;border:1px solid var(--line);
+    background:rgba(255,255,255,.03);color:var(--cream);font:inherit;font-size:.95rem;
+  }
+  .lead-form input[type=email]:focus{outline:none;border-color:var(--gold)}
+  .consent{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:.78rem;line-height:1.45}
+  .consent input{margin-top:4px;accent-color:var(--gold)}
+  .consent a{color:var(--gold-soft);text-decoration:underline}
+  .lead-msg{font-size:.82rem;min-height:18px;color:var(--green)}
+  .lead-extra{margin-top:12px;font-size:.84rem;color:var(--muted)}
+  .lead-extra a{color:var(--gold-soft);text-decoration:underline}
+  .tgbox{display:flex;flex-direction:column;justify-content:center}
+  .tgbox .btn{align-self:flex-start;margin-top:6px}
+  .hidden{display:none !important}
+  .faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+  .faq details{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px 18px}
+  .faq summary{cursor:pointer;font-weight:600;color:var(--cream)}
+  .faq p{color:var(--muted);font-size:.9rem;margin:10px 0 0}
+
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
@@ -206,6 +244,7 @@
     </a>
     <nav>
       <a href="#guida">La guida</a>
+      <a href="#comunita">Comunità</a>
       <a href="#segui">Dove seguirmi</a>
       <a href="#libri">Libri</a>
     </nav>
@@ -222,6 +261,7 @@
       <div class="actions reveal">
         <a class="btn btn-primary" href="https://www.youtube.com/channel/UCicAXk43ILxBt00Kah5FT5w" target="_blank" rel="noopener">▶ Iscriviti al canale</a>
         <a class="btn btn-ghost" href="#guida">Leggi la guida gratuita</a>
+        <a class="btn btn-ghost" href="#comunita">Entra nella community</a>
       </div>
       <div class="trust reveal">
         <span><b>1</b> lezione al giorno</span>
@@ -264,6 +304,46 @@
     </div>
   </section>
 
+  <section id="comunita">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">La community</span>
+        <h2>Non limitarti a guardare: porta una domanda</h2>
+        <p>Ogni giorno smontiamo una bugia sul denaro. Qui trovi il riassunto, la checklist e uno spazio per chiedere. Nessuna promessa di rendimento, nessun corso obbligatorio.</p>
+      </div>
+      <div class="community">
+        <article class="leadbox reveal">
+          <span class="eyebrow">Guida gratuita · 7 punti</span>
+          <h3>Ricevi la guida e la checklist</h3>
+          <p>Ti mandiamo la guida completa in 7 punti e il link alla checklist stampabile di 30 giorni. Solo educazione finanziaria: niente spam e nessuna consulenza personalizzata.</p>
+          <form id="lead-form" class="lead-form" action="https://formsubmit.co/ajax/sgarciacruz407@gmail.com" method="POST">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="_subject" value="Libertà Finanziaria — richiesta guida">
+            <input type="hidden" name="_template" value="table">
+            <input type="email" name="email" required autocomplete="email" placeholder="La tua email (es. nome@email.it)">
+            <label class="consent">
+              <input type="checkbox" required>
+              <span>Ho letto l’<a href="privacy.html">informativa privacy</a> e acconsento a ricevere la guida via email. Posso disiscrivermi in qualsiasi momento.</span>
+            </label>
+            <button class="btn btn-primary" type="submit">Ricevi la guida →</button>
+            <span class="lead-msg" id="lead-msg" role="status" aria-live="polite"></span>
+          </form>
+          <div class="lead-extra">
+            Senza attendere l’email: <a href="guida.html">leggi la guida in 7 punti</a> · <a href="checklist.html">stampa la checklist</a>.
+          </div>
+        </article>
+        <article class="tgbox reveal">
+          <span class="eyebrow">Community Telegram</span>
+          <h3>Un promemoria al giorno, nella tua tasca</h3>
+          <p>Ogni pubblicazione diventa un messaggio breve con il numero chiave, il video e una domanda. Puoi rispondere, chiedere e suggerire il prossimo tema.</p>
+          <p id="tg-off" class="hidden">Il canale si sta preparando: intanto lascia la tua email qui accanto 👉</p>
+          <a id="tg-link" class="btn btn-primary hidden" data-telegram-link href="https://t.me/" target="_blank" rel="noopener">Unisciti su Telegram →</a>
+          <p style="margin-top:14px;font-size:.8rem">Niente spam: un messaggio al giorno al massimo, sempre in italiano.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="segui">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -288,6 +368,10 @@
           <span class="ico" style="color:#e7e9ea"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.3L23 22h-6.8l-5.3-7-6.1 7H1.7l7.8-8.9L1 2h7l4.8 6.4L18.9 2zm-2.4 18h1.9L7.6 3.9H5.6L16.5 20z"/></svg></span>
           <span class="meta"><b>X</b><span>@sergioGC1997</span></span>
         </a>
+        <a id="tg-social" class="scard reveal hidden" data-telegram-link href="https://t.me/" target="_blank" rel="noopener">
+          <span class="ico" style="color:#2aabee"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.2 20c-.3 1.2-1 1.5-2 .9l-5.5-4.1-2.7 2.6c-.3.3-.6.6-1.2.6l.4-5.9 9.8-8.8c.4-.4-.1-.6-.6-.3L6.1 13.2.6 11.6c-1.2-.4-1.2-1.2.3-1.8l19.4-7.5c.9-.3 1.7.2 1.6 2z"/></svg></span>
+          <span class="meta"><b>Telegram</b><span>Community · 1 al giorno</span></span>
+        </a>
       </div>
     </div>
   </section>
@@ -305,25 +389,40 @@
           <h3>La psicologia del denaro</h3>
           <div class="author">Morgan Housel</div>
           <p>Perché il denaro è più comportamento che matematica. Il libro che spiega perché persone intelligenti prendono decisioni finanziarie stupide.</p>
-          <a href="https://www.amazon.it/s?k=la+psicologia+del+denaro+morgan+housel&tag=TUO-TAG-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
+          <a href="https://www.amazon.it/s?k=la+psicologia+del+denaro+morgan+housel&tag=ytfinance-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
         </article>
         <article class="book reveal">
           <div class="spine"></div>
           <h3>L’uomo più ricco di Babilonia</h3>
           <div class="author">George S. Clason</div>
           <p>Le regole senza tempo: paga prima te stesso, controlla le spese, fai fruttare l’oro. Un classico breve che si legge in una sera.</p>
-          <a href="https://www.amazon.it/s?k=l+uomo+piu+ricco+di+babilonia+clason&tag=TUO-TAG-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
+          <a href="https://www.amazon.it/s?k=l+uomo+piu+ricco+di+babilonia+clason&tag=ytfinance-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
         </article>
         <article class="book reveal">
           <div class="spine"></div>
           <h3>Il piccolo libro dell’investimento</h3>
           <div class="author">John C. Bogle</div>
           <p>La filosofia dell’investitore paziente: costi bassi, diversificazione, tempo. Il contrario del “market timing” che ti fa perdere soldi.</p>
-          <a href="https://www.amazon.it/s?k=il+piccolo+libro+dell+investimento+bogle&tag=TUO-TAG-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
+          <a href="https://www.amazon.it/s?k=il+piccolo+libro+dell+investimento+bogle&tag=ytfinance-21" target="_blank" rel="sponsored noopener">Vedi su Amazon →</a>
         </article>
       </div>
       <div class="note reveal">
         <b>Trasparenza:</b> i link ai libri sono affiliati. Se acquisti tramite questi link ricevo una piccola commissione, senza alcun costo aggiuntivo per te. Consiglio solo libri che ho letto o che consiglierei a un amico.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Domande frequenti</span>
+        <h2>Prima di iscriverti</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>La guida è davvero gratuita?</summary><p>Sì. La guida in 7 punti e la checklist di 30 giorni sono gratuite. Non vendiamo corsi e non promettiamo rendimenti.</p></details>
+        <details><summary>Questo sito fa consulenza finanziaria?</summary><p>No. È contenuto educativo generale in italiano: non sostituisce il parere di un professionista abilitato. Investire comporta rischi.</p></details>
+        <details><summary>Come funziona la community Telegram?</summary><p>Un messaggio breve al giorno con il numero chiave del video, il link e una domanda. Puoi rispondere e proporre il prossimo tema. Niente spam.</p></details>
+        <details><summary>Come disiscrivermi dall’email?</summary><p>In ogni email trovi il link per annullare l’iscrizione. Puoi anche scrivere all’indirizzo nella pagina Privacy.</p></details>
       </div>
     </div>
   </section>
@@ -352,12 +451,49 @@
     <div class="foot-links">
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Termini</a>
-      <a href="#guida">Guida</a>
+      <a href="guida.html">Guida 7 punti</a>
+      <a href="checklist.html">Checklist</a>
+      <a href="#comunita">Community</a>
     </div>
   </div>
 </footer>
 
 <script>
+  // CONFIG — una sola riga da completare quando il canale Telegram è pronto.
+  // Il link compare in tutte le sezioni solo se qui c'è un indirizzo t.me/...
+  var LF_CONFIG = { telegram: "" };
+
+  (function(){
+    var links = document.querySelectorAll('[data-telegram-link]');
+    if (LF_CONFIG.telegram) {
+      links.forEach(function(a){ a.href = LF_CONFIG.telegram; a.classList.remove('hidden'); });
+    }
+  })();
+
+  (function(){
+    var form = document.getElementById('lead-form');
+    var msg = document.getElementById('lead-msg');
+    if (!form) return;
+    form.addEventListener('submit', function(ev){
+      // FormSubmit conferma l'indirizzo una sola volta via email: dopo quelle
+      // click sul link di conferma, l'ajax functiona e qui mostro il messaggio.
+      if (form.action.indexOf('/ajax/') === -1) return;
+      ev.preventDefault();
+      var data = new FormData(form);
+      msg.textContent = 'Invio in corso…';
+      fetch(form.action, { method:'POST', body:data, headers:{'Accept':'application/json'} })
+        .then(function(r){ return r.json().catch(function(){ return {}; }); })
+        .then(function(){
+          msg.textContent = 'Fatto! Controlla la tua email: trovi la guida e la checklist.';
+          form.reset();
+        })
+        .catch(function(){
+          // Fallback: invio classico (pagina di ringraziamento di FormSubmit).
+          form.submit();
+        });
+    });
+  })();
+
   (function(){
     var els = document.querySelectorAll('.reveal');
     if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
